@@ -16,3 +16,5 @@ Successfully implemented Tensorflow solution into Frozen Lake and Unfrozen Lake 
     * _Because_: each weight represents a different state, so one-hot encoding ensures only the correct weight is selected (the current state's weight * 1, all else * 0).
 
 If we store successful episodes in a list, we can plot them with matplotlib.pyplot
+
+OpenAI Gym Environments page is still up actually, not sure if the performance visualizer is working though.
