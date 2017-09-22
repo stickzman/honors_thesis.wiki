@@ -8,6 +8,7 @@ Learning Rate and Discount need to be adjusted in different scenarios!
 Successfully implemented Tensorflow solution into Frozen Lake and Unfrozen Lake problems.
 * Frozen Lake: Completes 2000 episodes, less than 50% successful. (Occasionally it does **abysmally**)
   * When it fails a batch, it appears to be dropping the random action selection before the Q-network is mature enough to be relied on.
+    * If I choose a random value with a percentage that descends linearly, I get a success rate ~46%
 * Unfrozen Lake: 2000 eps, 97%+ successful
   * Solves the maze, but less reliable.
     * Can fail an episode well into the _700s_, while the Q-table approach takes <20 episodes to consistently win.
