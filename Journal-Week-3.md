@@ -1,0 +1,12 @@
+
+New Stats: Added percentage of successful episodes, first successful episode, and last failed episode.
+
+Learning Rate and Discount need to be adjusted in different scenarios!
+* A lower learning rate is more successful in slipping environment because it will be less likely to mess up q-table by assuming a slip into a hole will happen every time it tries that action. (like forgetting conflicting information?)
+* Would a lower Learning Rate help overall? (not really)
+
+Successfully implemented Tensorflow solution into Frozen Lake and Unfrozen Lake problems.
+* Frozen Lake: Completes 2000 episodes, less than 50% successful.
+* Unfrozen Lake: 
+
+If we store successful episodes in a list, we can plot them with matplotlib.pyplot
