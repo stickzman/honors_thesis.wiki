@@ -29,6 +29,6 @@ Just some clarity of my understanding of basic neural networks:
     * Introduces non-linearity without shrinking the data, avoiding vanishing gradient problem.
     * Leaky version allows for a very small slope for negative numbers.
     * Used for hidden layers
-  * Softmax: reduces k-dimensional tensor to k-dimensional vector of values adding up to one
+  * Softmax: reduces k-dimensional tensor to k-dimensional vector of values adding up to 1
     * Squashes output data into a probability distribution.
     * Used in the final output layer, primarily in classifiers.
