@@ -1,4 +1,4 @@
-### Actor-Critic
+# Actor-Critic
 I fixed the Actor-Critic model this week.  The bug had to do with how we were updating the critic.  The value function (critic) update was expecting a rewards array of size x (episode length) when we actually needed to feed it an array of size x by 1, because otherwise, it couldn't understand that each reward was for a single state and action, as those were wrapped in arrays while the rewards were not.
 
 Now that it's functional, it still isn't the best.  For the first thousand episodes, the agent does terribly, worse than choosing randomly.  I theorize this is because the critic has not yet learned to make good predictions and so steers the actor wrong.  After the critic learns, we see a sharp learning curve where the agent goes from a score of 10s to 200s in about 250 episodes. However, this approach is not stable.  The performance will dip below 100 for spouts of episodes, enough to drag the running average down, then spike back up to 100s of perfect episodes.
