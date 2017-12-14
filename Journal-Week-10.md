@@ -1,4 +1,4 @@
-### Genetic Algorithm
+# Genetic Algorithm
 This week I learned about genetic algorithms and tried to apply the method to CartPole.
 
 Genetic Algorithms mimic the natural process of evolution and natural selection.  The key difference is in the way my implementation of this works from the other methods I used is that no individual agent is ever "learning", and instead is following its instincts.
