@@ -15,3 +15,6 @@ The example network graph has a part that handles learning, taking in a history 
 ## Discounted Rewards
 Discounted Rewards in Policy Gradient are different than discounted future rewards in q-value.  We wait for the episode to finish then work backward through the received rewards adding and discounting them along the way.  This way, the longer the episode, the larger the initial rewards getting smaller over the episode length for this particular environment.
 > For each reward: running_add = running_add * discount_rate + reward
+
+## UnFrozenLake
+I pointed my policy gradient agent at the unFrozenLake environment, my own version of the Frozen Lake environment where I can set/remove the chance of slippage.  It wasn't able to learn to complete the game.  I don't think this method is a good fit for the problem as each move from beginning to the end in Frozen Lake is just as important unlike Cart Pole, and policy gradient puts more emphasis on earlier actions (usually)
