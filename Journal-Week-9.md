@@ -1,4 +1,4 @@
-### Convolutional Networks
+# Convolutional Networks
 In an attempt to find new methods to try, I looked at convolutional neural networks this week.  These networks take an image as input, say a 3 layered image (RGB), then run mathematical convolutions on the numerical data in each group of pixels to produce a smaller but deeper image.  This, in theory, should represent more information about the image, represented numerically.  Do this a few times and you have a **Deep Neural Network** which can learn to act based off of looking at the screen alone, just like people.
 
 I ran an example one I found online against essentially a graphical copy of FrozenLake, but where the board game changed every game (unlike FrozenLake).  The code was functional, however due to the intense mathematical operations required and the fact that I'm running on a laptop, it took just under 12 hours to run through its training.  Furthermore, it only won the game 20% of the time.
