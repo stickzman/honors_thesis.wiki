@@ -5,6 +5,8 @@
 3. When initializing the weights in the 60 gene model, I was picking 10 random weights then, due to a bug, just repeating them 6 times, greatly reducing diversity.  This is why the 60 model started off worse than the 10 and 14 gene model.  I corrected this error and now they start the same.
 
 ## Results
-With these fixes in place, the genetic algorithm did very well. It finally was able to create children that surpassed the adults.  In fact, it often reached 200 fitness in just a couple generations and stayed there.  Sometimes the first generation would include an individual who immediately scores 200, and instead of improving, the rest of the individual's slowly score similarly as the fittest indv's genes populate.
+With these fixes in place, all models of the genetic algorithm did very well. It finally was able to create children that surpassed the adults.  In fact, it often reached 200 fitness in just a couple generations and stayed there.  Sometimes the first generation would include an individual who immediately scores 200, and instead of improving, the rest of the individual's slowly score similarly as the fittest indv's genes populate.
+
+Interestingly, all models had a tougher time with negative numbers than positive, like if the range of possible weights were -100 to 100 instead of 0 to 100.  However, all of them were able to overcome and in just 10 generations got 200 fitness or close to it.
 
 This worked almost too well for my purposes and points to the possibility that CartPole is simply not a very complex or large search space, but it was exciting to see it learn through evolution.
