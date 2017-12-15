@@ -1,0 +1,9 @@
+# Functioning Genetic Algorithm
+**I fixed the genetic algorithm finally!**  There was a number of bugs along the way, the most notable were:
+1. Due to a glitch, I was creating children but only ever injecting one back into the population, the rest were being immediately discarded. With that fixed, we saw the children re-entering the population, but still doing terribly.
+2. The big one: I wasn't updating the children's weights.  In the code I was updating the genome, which meant the id changed and everything looked good, but there was one line where I wrote `self.__buildWeightDict` instead of `self.__buildWeightDict()`.  Not calling that function when updating the genome was catastrophic because that function is actually the one that takes the genome and converts it to real variable weights that can be used by the network.  I was accidentally only ever calling it when the individual was created, which is why things ran initially, but then the children were still running with the weak indv.s weights, which is why they did consistently terribly.
+3. When initializing the weights in the 60 gene model, I was picking 10 random weights then, due to a bug, just repeating them 6 times, greatly reducing diversity.  This is why the 60 model started off worse than the 10 and 14 gene model.  I corrected this error and now they start the same.
+
+With these fixes in place, the genetic algorithm did very well. It finally was able to create children that surpassed the adults.  In fact, it often reached 200 fitness in just a couple generations and stayed there.  Sometimes the first generation would include an individual who immediately scores 200, and instead of improving, the rest of the individual's slowly score similarly as the fittest indv's genes populate.
+
+This worked almost too well for my purposes and points to the possibility that CartPole is simply not a very complex or large search space, but it was exciting to see it learn through evolution.
